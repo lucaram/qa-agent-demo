@@ -1,0 +1,16 @@
+name: QA-Agent Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: lucaram/QA-Agent@feature/risk-aware-report
+        with:
+          target: "."
+          run-tests: "true"
