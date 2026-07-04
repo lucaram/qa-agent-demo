@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: lucaram/QA-Agent@feature/risk-aware-report
+      - uses: lucaram/QA-Agent@v1
         with:
           target: "."
           run-tests: "true"
